@@ -13,7 +13,8 @@
 			href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Inter:wght@400&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap"
 			rel="stylesheet"
 		/>
-		<link rel="shortcut icon" href="favicon.svg" type="image/x-icon" />
+		<link rel="shortcut icon" href="./favicon.svg" type="image/x-icon" />
+		<link rel="stylesheet" href="./style.css" />
 		<script id="tailwind-config">
 			tailwind.config = {
 				darkMode: "class",
@@ -220,9 +221,9 @@
 		</header>
 		<main class="flex-grow mt-32 md:mt-10">
 			<section
-				class="max-w-container-max h-screen mx-auto px-lg py-xl flex flex-col lg:flex-row items-center gap-xl"
+				class="max-w-container-max h-max mx-auto px-lg py-xl flex flex-col lg:flex-row items-center gap-xl justify-start"
 			>
-				<div class="flex-1 space-y-md">
+				<div class="grid gap-2">
 					<h1
 						class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface"
 					>
@@ -241,10 +242,7 @@
 							class="bg-primary text-on-primary px-4 py-2 md:px-md md:py-sm rounded-DEFAULT font-label-caps text-label-caps flex items-center gap-xs hover:opacity-90 transition-opacity"
 						>
 							<span>Get Started</span>
-							<img
-								src="https://api.iconify.design/lucide:arrow-big-right.svg?color=%232d2c8c"
-								alt=""
-							/>
+							<img src="./icons/arrow-big-right.svg" alt="" />
 						</a>
 						<a
 							href="https://github.com/Ravish-Ranjan"
@@ -367,7 +365,10 @@
 									UPI
 								</button>
 							</div>
-							<div id="form-fields" class="space-y-sm"></div>
+							<div
+								id="form-fields"
+								class="grid grid-cols-2 gap-2"
+							></div>
 							<div class="grid grid-cols-2 gap-md">
 								<div class="space-y-sm">
 									<label
@@ -424,7 +425,7 @@
 									></span>
 									<button id="copy-url">
 										<img
-											src="https://api.iconify.design/lucide:copy.svg?color=%23b5b4e0"
+											src="./icons/copy.svg"
 											class="size-5"
 											alt=""
 										/>
@@ -476,11 +477,7 @@
 					<div
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
-						<img
-							src="https://api.iconify.design/lucide:link.svg?color=%23b5b4e0"
-							class="w-8 h-8"
-							alt=""
-						/>
+						<img src="./icons/link.svg" class="w-8 h-8" alt="" />
 						<span
 							class="font-label-caps text-label-caps text-on-surface"
 							>URL / Link</span
@@ -489,11 +486,7 @@
 					<div
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
-						<img
-							src="https://api.iconify.design/lucide:wifi.svg?color=%23b5b4e0"
-							class="w-8 h-8"
-							alt=""
-						/>
+						<img src="./icons/wifi.svg" class="w-8 h-8" alt="" />
 						<span
 							class="font-label-caps text-label-caps text-on-surface"
 							>WiFi Connection</span
@@ -502,11 +495,7 @@
 					<div
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
-						<img
-							src="https://api.iconify.design/lucide:contact.svg?color=%23b5b4e0"
-							class="w-8 h-8"
-							alt=""
-						/>
+						<img src="./icons/contact.svg" class="w-8 h-8" alt="" />
 						<span
 							class="font-label-caps text-label-caps text-on-surface"
 							>vCard / MeCard</span
@@ -516,7 +505,7 @@
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
 						<img
-							src="https://api.iconify.design/lucide:circle-dollar-sign.svg?color=%23b5b4e0"
+							src="./icons/circle-dollar-sign.svg"
 							class="w-8 h-8"
 							alt=""
 						/>
@@ -529,7 +518,7 @@
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
 						<img
-							src="https://api.iconify.design/streamline-ultimate:cash-payment-bill-bold.svg?color=%23b5b4e0"
+							src="./icons/cash-payment-bill-bold.svg"
 							class="w-8 h-8"
 							alt=""
 						/>
@@ -542,7 +531,7 @@
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
 						<img
-							src="https://api.iconify.design/lucide:message-circle-more.svg?color=%23b5b4e0"
+							src="./icons/message-circle-more.svg"
 							class="w-8 h-8"
 							alt=""
 						/>
@@ -555,7 +544,7 @@
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
 						<img
-							src="https://api.iconify.design/lucide:phone-call.svg?color=%23b5b4e0"
+							src="./icons/phone-call.svg"
 							class="w-8 h-8"
 							alt=""
 						/>
@@ -567,11 +556,7 @@
 					<div
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
-						<img
-							src="https://api.iconify.design/lucide:mail.svg?color=%23b5b4e0"
-							class="w-8 h-8"
-							alt=""
-						/>
+						<img src="./icons/mail.svg" class="w-8 h-8" alt="" />
 						<span
 							class="font-label-caps text-label-caps text-on-surface"
 							>Email Draft</span
@@ -581,7 +566,7 @@
 						class="shadow-white/20 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
 						<img
-							src="https://api.iconify.design/lucide:calendar-1.svg?color=%23b5b4e0"
+							src="./icons/calendar.svg"
 							class="w-8 h-8"
 							alt=""
 						/>
@@ -593,11 +578,7 @@
 					<div
 						class="shadow-white/30 shadow-sm bg-white/5 rounded-2xl p-md flex flex-col items-center text-center gap-sm transition-colors cursor-pointer"
 					>
-						<img
-							src="https://api.iconify.design/lucide:earth.svg?color=%23b5b4e0"
-							class="w-8 h-8"
-							alt=""
-						/>
+						<img src="./icons/earth.svg" class="w-8 h-8" alt="" />
 						<span
 							class="font-label-caps text-label-caps text-on-surface"
 							>Geo Location</span
@@ -637,7 +618,7 @@
 							>
 							<span
 								class="text-surface-variant font-code-sm text-code-sm flex items-center"
-								>/api/create</span
+								>/api/v2</span
 							>
 						</div>
 					</div>
@@ -716,7 +697,7 @@
 								<code id="integration-code" class="h-40 grid overflow-h-auto"></code>
 								<button id="copy-integration" class="absolute bottom-4 right-4 grid place-items-center">
 										<img
-											src="https://api.iconify.design/lucide:copy.svg?color=%23b5b4e0"
+											src="./icons/copy.svg"
 											class="size-5"
 											alt="copy"
 										/>

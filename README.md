@@ -32,7 +32,7 @@ See [FORMATS.md](FORMATS.md) for detailed format examples.
 
 #### v1 (existing)
 
-Base path: `/api`
+Base path: `/api` depricated (this format will no longer work use version-v2)
 
 - `GET /api/create/:type`
 - `POST /api/create/:type`
